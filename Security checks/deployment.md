@@ -1,3 +1,3 @@
-# deployment
+# Deployment
 
-Security checks: the rules for deployment.
+Two people check every release before it goes out.
